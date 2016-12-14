@@ -1,3 +1,0 @@
-##  Useful Definitions
-### Polynomial time:
-
